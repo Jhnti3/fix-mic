@@ -23,3 +23,6 @@ O programa usa o nível de entrada do dispositivo de gravação padrão do Windo
 ## Compilar
 
 O projeto usa C# e Windows Forms do .NET Framework já presente no Windows 11. Encerre o Fix Mic pelo menu **Sair** e execute `build.ps1` no PowerShell para recompilar nesta pasta.
+
+<img width="391" height="359" alt="image" src="https://github.com/user-attachments/assets/9957b264-e601-457c-8fb5-a8e170101e3b" />
+
