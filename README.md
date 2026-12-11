@@ -1,6 +1,8 @@
 # Fix Mic
 
 O Fix Mic mantém o volume de entrada do microfone padrão do Windows em **100%**. Ao trocar o microfone padrão, o programa passa a acompanhar o novo dispositivo.
+<img width="391" height="359" alt="image" src="https://github.com/user-attachments/assets/335a2f6f-0f12-40ac-93ab-cf62958f3402" />
+
 
 ## Download
 
